@@ -1,3 +1,4 @@
+import utils.session
 import random
 #y
 def get_def_and_pop(word_list, word_dict):#this function will return the value by getting the key where key is the word and defination is a value
